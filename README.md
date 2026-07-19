@@ -1,4 +1,4 @@
-# Strategic Classification: Paper Reproduction
+# Strategic Classification
 
 **Reproduction of:** "Strategic Classification" by Hardt, Megiddo, Papadimitriou, and Wootters (ITCS 2016)
 
